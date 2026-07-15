@@ -27,7 +27,6 @@ const POSTS = [
   { title: "The 7 Foundations Every Healthy Marriage Needs", cat: "Build", date: "Jul 4, 2026", excerpt: "Skip one of these and everything else becomes twice as hard." },
 ];
 
-export default function _() {}
 
 function Blog() {
   return (

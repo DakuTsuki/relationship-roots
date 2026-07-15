@@ -35,7 +35,7 @@ function Services() {
       <section className="container-prose py-20">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s) => (
-            <div key={s.title} className="rounded-2xl border border-border bg-card p-7 shadow-soft/50">
+            <div key={s.title} className="rounded-2xl border border-border bg-card p-7">
               <div className="grid h-12 w-12 place-items-center rounded-xl bg-accent text-2xl">{s.icon}</div>
               <h2 className="mt-5 font-serif text-xl text-foreground">{s.title}</h2>
               <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>

@@ -64,7 +64,7 @@ function Books() {
           {visible.map((b) => (
             <article
               key={b.slug}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft/60 transition hover:shadow-elegant"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-card transition hover:shadow-elegant"
             >
               <div className="relative aspect-[3/4] w-full bg-gradient-to-br from-primary/90 to-primary text-primary-foreground">
                 <div className="absolute inset-0 flex flex-col justify-between p-6">
