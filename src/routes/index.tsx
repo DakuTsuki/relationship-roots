@@ -232,7 +232,7 @@ function Home() {
               Engineering Management from Northumbria University (UK), Praise brings the
               same clarity, structure, and integrity to relationships that she brought to
               engineering. Married for over 20 years and former host of “Praiselife Line,”
-              he is currently developing the Life &amp; Relationship Matters Academy.
+              she is currently developing the Life &amp; Relationship Matters Academy.
             </p>
             <Link
               to="/about"
