@@ -2,8 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import heroImg from "../assets/hero.jpg";
-import founderAsset from "../assets/founder.jpg.asset.json";
-const founderImg = founderAsset.url;
+import founderImg from "../assets/founder.jpg";
 import { SERVICES, ROADMAP, AUDIENCES, WHY_US } from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
