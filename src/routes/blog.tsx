@@ -5,14 +5,14 @@ import { SiteLayout } from "../components/site/SiteLayout";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "Blog & Podcast — Life & Relationship Matters" },
+      { title: "Blog & Podcast, Life & Relationship Matters" },
       {
         name: "description",
         content:
           "Weekly essays and podcast episodes on love, marriage, healing, and personal growth from Engr. Praise Iworima.",
       },
-      { property: "og:title", content: "Blog & Podcast — Life & Relationship Matters" },
-      { property: "og:description", content: "Learn, grow, and stay inspired — new writing and conversations every week." },
+      { property: "og:title", content: "Blog & Podcast, Life & Relationship Matters" },
+      { property: "og:description", content: "Learn, grow, and stay inspired, new writing and conversations every week." },
     ],
   }),
   component: Blog,
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/blog")({
 const POSTS = [
   { title: "The Question Every Single Should Answer Before Dating", cat: "Prepare", date: "Aug 12, 2026", excerpt: "Before you look for the right person, become the right person. Here's where to start." },
   { title: "5 Red Flags That Look Like Love", cat: "Discern", date: "Aug 5, 2026", excerpt: "Some warning signs wear a very convincing costume. Learn to see through them." },
-  { title: "How to Have the Money Conversation Before You Marry", cat: "Decide", date: "Jul 28, 2026", excerpt: "A step-by-step script for the talk most couples avoid — and shouldn't." },
+  { title: "How to Have the Money Conversation Before You Marry", cat: "Decide", date: "Jul 28, 2026", excerpt: "A step-by-step script for the talk most couples avoid, and shouldn't." },
   { title: "The Truth About Difficult Conversations in Marriage", cat: "Communicate", date: "Jul 20, 2026", excerpt: "What's really happening when a small disagreement becomes a big fight." },
   { title: "From Heartbreak to Wholeness: A 90-Day Path", cat: "Heal", date: "Jul 12, 2026", excerpt: "Grief has a shape. Here is a gentle framework for moving through it." },
   { title: "The 7 Foundations Every Healthy Marriage Needs", cat: "Build", date: "Jul 4, 2026", excerpt: "Skip one of these and everything else becomes twice as hard." },
@@ -66,7 +66,7 @@ function Blog() {
         <div className="container-prose grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:items-center">
           <div>
             <div className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">The Podcast</div>
-            <h2 className="mt-3 font-serif text-4xl">Praiselife Line — the conversations continue.</h2>
+            <h2 className="mt-3 font-serif text-4xl">Praiselife Line, the conversations continue.</h2>
             <p className="mt-4 text-primary-foreground/75">
               Honest, wise, and warm conversations for singles, couples, and everyone in between.
             </p>

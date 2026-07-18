@@ -26,7 +26,7 @@ export const BOOKS: Book[] = [
     title: "30 Red Flags You Should Never Ignore",
     tagline: "Spot the signs before they cost you a lifetime.",
     description:
-      "A practical field guide to the warning signs that matter — and what to do when you see them.",
+      "A practical field guide to the warning signs that matter, and what to do when you see them.",
     price: 6500,
   },
   {
@@ -85,7 +85,7 @@ export const SERVICES = [
   { icon: "📚", title: "Books & Digital Resources", desc: "Books, guides, and digital tools grounded in timeless wisdom." },
   { icon: "💻", title: "Online Learning", desc: "Self-paced courses you can start anywhere, anytime." },
   { icon: "🌱", title: "Personal Growth & Emotional Wellness", desc: "Programs to help you grow inwardly as you love outwardly." },
-  { icon: "🎓", title: "Life & Relationship Matters Academy", desc: "Coming soon — a home for structured, transformational learning." },
+  { icon: "🎓", title: "Life & Relationship Matters Academy", desc: "Coming soon, a home for structured, transformational learning." },
 ];
 
 export const AUDIENCES = [
@@ -101,7 +101,7 @@ export const AUDIENCES = [
 ];
 
 export const WHY_US = [
-  { title: "Warm & Encouraging", desc: "A safe place to grow — no shame, no judgment." },
+  { title: "Warm & Encouraging", desc: "A safe place to grow, no shame, no judgment." },
   { title: "Honest & Respectful", desc: "Truth spoken with care, always." },
   { title: "Practical & Actionable", desc: "Frameworks you can use this week." },
   { title: "Grounded in Integrity", desc: "Values-led, character-first teaching." },

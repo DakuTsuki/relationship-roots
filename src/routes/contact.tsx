@@ -5,13 +5,13 @@ import { SiteLayout } from "../components/site/SiteLayout";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Life & Relationship Matters" },
+      { title: "Contact, Life & Relationship Matters" },
       {
         name: "description",
         content:
           "Get in touch with Life & Relationship Matters. Book speaking engagements, coaching, or send us a message.",
       },
-      { property: "og:title", content: "Contact — Life & Relationship Matters" },
+      { property: "og:title", content: "Contact, Life & Relationship Matters" },
       { property: "og:description", content: "Book Praise for a talk, request coaching, or start a conversation." },
     ],
   }),
@@ -46,7 +46,7 @@ function Contact() {
             </div>
             <div className="rounded-2xl border border-border bg-card p-6">
               <div className="flex items-center gap-3 text-primary"><MapPin className="h-5 w-5" /><span className="font-serif text-lg">Based in</span></div>
-              <p className="mt-2 text-sm text-muted-foreground">Port Harcourt, Nigeria — serving audiences worldwide.</p>
+              <p className="mt-2 text-sm text-muted-foreground">Port Harcourt, Nigeria, serving audiences worldwide.</p>
             </div>
           </div>
 

@@ -6,13 +6,13 @@ import { SiteLayout } from "../components/site/SiteLayout";
 export const Route = createFileRoute("/resources")({
   head: () => ({
     meta: [
-      { title: "Free Resources — Life & Relationship Matters" },
+      { title: "Free Resources, Life & Relationship Matters" },
       {
         name: "description",
         content:
           "Free downloadable guides: Marriage Readiness Checklist, 7 Questions Every Couple Must Ask Before Marriage, and more.",
       },
-      { property: "og:title", content: "Free Resources — Life & Relationship Matters" },
+      { property: "og:title", content: "Free Resources, Life & Relationship Matters" },
       { property: "og:description", content: "Start your marriage preparation journey with free, practical guides." },
     ],
   }),
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/resources")({
 
 const RESOURCES = [
   { title: "Marriage Readiness Checklist", desc: "The essential self-assessment every couple should complete before saying 'I do.'" },
-  { title: "7 Questions Every Couple Must Ask Before Marriage", desc: "The conversations that reveal whether you're truly ready — together." },
+  { title: "7 Questions Every Couple Must Ask Before Marriage", desc: "The conversations that reveal whether you're truly ready, together." },
   { title: "Reflection Guide for Singles", desc: "Prompts to help you prepare your heart and mind for the right relationship." },
   { title: "Healing Journal Prompts", desc: "Gentle prompts for anyone moving from heartbreak toward wholeness." },
 ];
@@ -39,7 +39,7 @@ function Resources() {
             Start Your Marriage Preparation Journey
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            Practical guides, checklists, and reflection tools — free when you join our community.
+            Practical guides, checklists, and reflection tools, free when you join our community.
           </p>
         </div>
       </section>

@@ -5,14 +5,14 @@ import { SERVICES } from "../lib/site-data";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Life & Relationship Matters" },
+      { title: "Services, Life & Relationship Matters" },
       {
         name: "description",
         content:
           "Relationship education, coaching, speaking engagements, workshops, books, and online learning by Life & Relationship Matters.",
       },
-      { property: "og:title", content: "Services — Life & Relationship Matters" },
-      { property: "og:description", content: "Wisdom, delivered every way you learn — coaching, courses, books, and speaking." },
+      { property: "og:title", content: "Services, Life & Relationship Matters" },
+      { property: "og:description", content: "Wisdom, delivered every way you learn, coaching, courses, books, and speaking." },
     ],
   }),
   component: Services,
@@ -28,7 +28,7 @@ function Services() {
             Wisdom, delivered every way you learn.
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            From private coaching to keynote workshops, we meet you where you are — and walk with you to where you're going.
+            From private coaching to keynote workshops, we meet you where you are, and walk with you to where you're going.
           </p>
         </div>
       </section>
@@ -47,7 +47,7 @@ function Services() {
             <div>
               <h2 className="font-serif text-3xl md:text-4xl">Ready to work together?</h2>
               <p className="mt-3 text-primary-foreground/75">
-                Bring the message of Life &amp; Relationship Matters to your church, school, or organization — or begin one-on-one coaching today.
+                Bring the message of Life &amp; Relationship Matters to your church, school, or organization, or begin one-on-one coaching today.
               </p>
             </div>
             <div className="flex flex-wrap gap-3 md:justify-end">
