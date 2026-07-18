@@ -74,25 +74,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Life & Relationship Matters — Timeless Wisdom for Healthier Relationships" },
+      { title: "Life & Relationship Matters — Coaching, Books & Roadmap by Praise Iworima" },
       {
         name: "description",
         content:
-          "Relationship education, coaching, books and resources by Engr. Praise Iworima. Helping you build healthier relationships and live a more fulfilling life.",
+          "Life & Relationship Matters helps you build healthier relationships and a more fulfilling life through coaching, books, the Relationship Roadmap™, and free resources by Engr. Praise Iworima.",
       },
       { name: "author", content: "Engr. Praise Iworima" },
       { property: "og:title", content: "Life & Relationship Matters" },
       {
         property: "og:description",
         content:
-          "Timeless wisdom. Healthier relationships. Better living. Books, coaching, and the Relationship Roadmap™ by Engr. Praise Iworima.",
+          "Coaching, books, and the Relationship Roadmap™ by Engr. Praise Iworima — timeless wisdom for healthier relationships and better living.",
       },
+      { property: "og:site_name", content: "Life & Relationship Matters" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
