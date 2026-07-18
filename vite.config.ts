@@ -12,4 +12,7 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Target Vercel for self-deploys. Inside the Lovable sandbox this override
+  // is ignored and the cloudflare preset is forced automatically.
+  nitro: { preset: "vercel" },
 });

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "../components/site/SiteLayout";
-import founderImg from "../assets/founder.jpg";
+import founderAsset from "../assets/founder.jpg.asset.json";
+const founderImg = founderAsset.url;
 import { CORE_VALUES } from "../lib/site-data";
 
 export const Route = createFileRoute("/about")({
