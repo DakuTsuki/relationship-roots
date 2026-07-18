@@ -7,13 +7,13 @@ import { BOOKS } from "../lib/site-data";
 export const Route = createFileRoute("/books")({
   head: () => ({
     meta: [
-      { title: "Books & Shop — Life & Relationship Matters" },
+      { title: "Books & Shop, Life & Relationship Matters" },
       {
         name: "description",
         content:
-          "Shop books by Engr. Praise Iworima — companions to every stage of The Relationship Roadmap™. Secure checkout via Paystack or Flutterwave.",
+          "Shop books by Engr. Praise Iworima, companions to every stage of The Relationship Roadmap™. Secure checkout via Paystack or Flutterwave.",
       },
-      { property: "og:title", content: "Books & Shop — Life & Relationship Matters" },
+      { property: "og:title", content: "Books & Shop, Life & Relationship Matters" },
       { property: "og:description", content: "Six books. One roadmap. Wisdom for every stage of love, marriage, and healing." },
     ],
   }),
@@ -87,7 +87,7 @@ function Books() {
                   <div className="font-serif text-xl text-foreground">{formatNaira(b.price)}</div>
                   <button
                     className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90"
-                    onClick={() => alert("Checkout integration (Paystack / Flutterwave) — add API keys in src/lib/payments.ts")}
+                    onClick={() => alert("Checkout integration (Paystack / Flutterwave), add API keys in src/lib/payments.ts")}
                   >
                     <ShoppingBag className="h-4 w-4" />
                     Buy Now

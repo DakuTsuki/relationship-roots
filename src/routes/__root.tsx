@@ -74,7 +74,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Life & Relationship Matters — Coaching, Books & Roadmap by Praise Iworima" },
+      { title: "Life & Relationship Matters, Coaching, Books & Roadmap by Praise Iworima" },
       {
         name: "description",
         content:
@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "Coaching, books, and the Relationship Roadmap™ by Engr. Praise Iworima — timeless wisdom for healthier relationships and better living.",
+          "Coaching, books, and the Relationship Roadmap™ by Engr. Praise Iworima, timeless wisdom for healthier relationships and better living.",
       },
       { property: "og:site_name", content: "Life & Relationship Matters" },
       { property: "og:type", content: "website" },

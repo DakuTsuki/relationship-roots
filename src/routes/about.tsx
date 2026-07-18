@@ -6,13 +6,13 @@ import { CORE_VALUES } from "../lib/site-data";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Engr. Praise Iworima | Life & Relationship Matters" },
+      { title: "About, Engr. Praise Iworima | Life & Relationship Matters" },
       {
         name: "description",
         content:
-          "Meet Engr. Praise Iworima — engineer, relationship educator, speaker, and author with over 20 years of marriage and 15+ years in leadership.",
+          "Meet Engr. Praise Iworima, engineer, relationship educator, speaker, and author with over 20 years of marriage and 15+ years in leadership.",
       },
-      { property: "og:title", content: "About — Engr. Praise Iworima" },
+      { property: "og:title", content: "About, Engr. Praise Iworima" },
       { property: "og:description", content: "The story, mission, and values behind Life & Relationship Matters." },
     ],
   }),
@@ -31,7 +31,7 @@ function About() {
                 Engr. Praise Iworima
               </h1>
               <p className="mt-3 text-sm uppercase tracking-widest text-muted-foreground">
-                Founder · Relationship Educator · Speaker · Author
+                Founder, Relationship Educator, Speaker, Author
               </p>
               <div className="mt-6 space-y-4 text-muted-foreground">
                 <p>
@@ -41,14 +41,14 @@ function About() {
                   Engineering Management from Northumbria University in the United Kingdom.
                 </p>
                 <p>
-                  Alongside his engineering career, he has spent more than two decades
+                  Alongside her engineering career, she has spent more than two decades
                   studying and living the principles of healthy relationships. As the
-                  former host of “Praiselife Line,” he has guided thousands of listeners
+                  former host of “Praiselife Line,” she has guided thousands of listeners
                   through the honest, practical conversations most of us were never taught.
                 </p>
                 <p>
                   Married for over 20 years, Praise is currently developing the Life &amp;
-                  Relationship Matters Academy — a home for structured, transformational
+                  Relationship Matters Academy, a home for structured, transformational
                   learning on love, marriage, and personal growth.
                 </p>
               </div>
@@ -78,7 +78,7 @@ function About() {
           <div className="rounded-3xl border border-border bg-card p-8">
             <div className="eyebrow">Our Vision</div>
             <p className="mt-4 font-serif text-2xl leading-snug text-foreground">
-              A generation equipped with the wisdom to build healthy, lasting, and fulfilling relationships.
+              To raise a generation equipped with the wisdom to build healthy, lasting, and fulfilling relationships.
             </p>
           </div>
           <div className="rounded-3xl border border-border bg-card p-8">

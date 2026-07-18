@@ -74,13 +74,13 @@ function Home() {
       <section className="container-prose py-20 text-center">
         <div className="eyebrow">Welcome</div>
         <h2 className="mx-auto mt-3 max-w-3xl font-serif text-3xl leading-tight text-foreground sm:text-4xl">
-          Healthy relationships don't happen by chance. They are built — with wisdom,
+          Healthy relationships don't happen by chance. They are built, with wisdom,
           intention, and honest work.
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-muted-foreground">
           Life &amp; Relationship Matters exists to help you learn the skills, mindsets,
           and truths that make love, marriage, and personal growth thrive. Whether you're
-          single, dating, engaged, married, or healing — there is a wiser next step, and
+          single, dating, engaged, married, or healing, there is a wiser next step, and
           we'll walk it with you.
         </p>
       </section>
@@ -91,11 +91,11 @@ function Home() {
           {[
             {
               tag: "Our Vision",
-              body: "A generation of individuals and couples equipped with the wisdom to build healthy, lasting, and fulfilling relationships.",
+              body: "To raise a generation of individuals and couples equipped with the wisdom to build healthy, lasting, and fulfilling relationships.",
             },
             {
               tag: "Our Mission",
-              body: "To educate, coach, and inspire people to make wiser decisions in love, marriage, and life — through practical teaching, honest conversation, and intentional growth.",
+              body: "To educate, coach, and inspire people to make wiser decisions in love, marriage, and life, through practical teaching, honest conversation, and intentional growth.",
             },
           ].map((c) => (
             <div key={c.tag} className="rounded-3xl border border-border bg-card p-8 shadow-soft">
@@ -225,12 +225,12 @@ function Home() {
             <div className="eyebrow">Meet the Founder</div>
             <h2 className="mt-3 font-serif text-4xl text-foreground">Engr. Praise Iworima</h2>
             <p className="mt-2 text-sm uppercase tracking-widest text-muted-foreground">
-              Relationship Educator · Speaker · Author
+              Relationship Educator, Speaker, Author
             </p>
             <p className="mt-6 text-muted-foreground">
               With over 15 years of leadership in Nigeria's power sector and a Master's in
               Engineering Management from Northumbria University (UK), Praise brings the
-              same clarity, structure, and integrity to relationships that he brought to
+              same clarity, structure, and integrity to relationships that she brought to
               engineering. Married for over 20 years and former host of “Praiselife Line,”
               he is currently developing the Life &amp; Relationship Matters Academy.
             </p>
@@ -269,7 +269,7 @@ function Home() {
           <div className="grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-center">
             <div>
               <div className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Join Our Community</div>
-              <h2 className="mt-3 font-serif text-3xl md:text-4xl">Wisdom for wiser decisions — in your inbox.</h2>
+              <h2 className="mt-3 font-serif text-3xl md:text-4xl">Wisdom for wiser decisions, in your inbox.</h2>
               <p className="mt-3 text-primary-foreground/75">
                 Weekly reflections, tools, and early access to new books and courses.
               </p>
@@ -300,7 +300,7 @@ function Home() {
         <div className="rounded-[2rem] border border-border bg-cream p-10 text-center md:p-16">
           <div className="eyebrow">Ready to Begin?</div>
           <h2 className="mx-auto mt-3 max-w-2xl font-serif text-3xl leading-tight text-foreground md:text-4xl">
-            Your next wise decision could change the course of your relationships — and your life.
+            Your next wise decision could change the course of your relationships, and your life.
           </h2>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link to="/books" className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90">

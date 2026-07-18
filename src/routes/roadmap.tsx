@@ -6,11 +6,11 @@ import { ROADMAP } from "../lib/site-data";
 export const Route = createFileRoute("/roadmap")({
   head: () => ({
     meta: [
-      { title: "The Relationship Roadmap™ — Six Essential Stages" },
+      { title: "The Relationship Roadmap™, Six Essential Stages" },
       {
         name: "description",
         content:
-          "The Relationship Roadmap™: a six-stage journey from preparation to a marriage that lasts — with a book for every stage.",
+          "The Relationship Roadmap™: a six-stage journey from preparation to a marriage that lasts, with a book for every stage.",
       },
       { property: "og:title", content: "The Relationship Roadmap™" },
       { property: "og:description", content: "One journey. Six essential stages. A wiser next step for every season." },
@@ -29,7 +29,7 @@ function Roadmap() {
             One Journey. Six Essential Stages.
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-primary-foreground/75">
-            A framework — and a set of companion books — for every wise step from single life to a marriage that truly lasts.
+            A framework, and a set of companion books, for every wise step from single life to a marriage that truly lasts.
           </p>
         </div>
       </section>
@@ -42,7 +42,7 @@ function Roadmap() {
               </span>
               <div className="rounded-2xl border border-border bg-card p-7">
                 <div className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                  Stage {r.stage} · {r.name}
+                  Stage {r.stage}, {r.name}
                 </div>
                 <h2 className="mt-3 font-serif text-2xl text-foreground md:text-3xl">{r.book}</h2>
                 <Link
