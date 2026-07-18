@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { Menu, X, Mail, Instagram, Facebook, Youtube } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const navLinks = [
   { to: "/", label: "Home" },
@@ -20,9 +21,13 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur">
         <div className="container-prose flex h-16 items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2 min-w-0" onClick={() => setOpen(false)}>
-            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground font-serif text-lg">
-              L
-            </span>
+            <img
+              src={logo}
+              alt="Life & Relationship Matters logo"
+              width={36}
+              height={36}
+              className="h-9 w-9 shrink-0 rounded-full object-contain"
+            />
             <span className="truncate font-serif text-lg font-semibold text-foreground">
               Life &amp; Relationship Matters
             </span>
