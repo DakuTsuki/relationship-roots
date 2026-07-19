@@ -128,7 +128,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         <div className="border-t border-primary-foreground/10">
           <div className="container-prose flex flex-col gap-2 py-5 text-xs text-primary-foreground/60 sm:flex-row sm:items-center sm:justify-between">
             <div>© {new Date().getFullYear()} Life &amp; Relationship Matters. All rights reserved.</div>
-            <div>hello@lifeandrelationshipmatters.com</div>
+            <div>info@lifeandrelationshipmatters.com · +44 07962 692419 · Durham, UK</div>
           </div>
         </div>
       </footer>
