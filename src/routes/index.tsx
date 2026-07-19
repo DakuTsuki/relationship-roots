@@ -3,6 +3,7 @@ import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import heroImg from "../assets/hero.jpg";
 import founderImg from "../assets/founder.jpg";
+import leadCoachAsset from "../assets/lead-coach.jpg.asset.json";
 import { SERVICES, ROADMAP, AUDIENCES, WHY_US } from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
