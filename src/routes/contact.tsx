@@ -38,15 +38,15 @@ function Contact() {
           <div className="space-y-6">
             <div className="rounded-2xl border border-border bg-card p-6">
               <div className="flex items-center gap-3 text-primary"><Mail className="h-5 w-5" /><span className="font-serif text-lg">Email</span></div>
-              <p className="mt-2 text-sm text-muted-foreground">hello@lifeandrelationshipmatters.com</p>
+              <a href="mailto:info@lifeandrelationshipmatters.com" className="mt-2 block text-sm text-muted-foreground hover:text-primary">info@lifeandrelationshipmatters.com</a>
             </div>
             <div className="rounded-2xl border border-border bg-card p-6">
               <div className="flex items-center gap-3 text-primary"><Phone className="h-5 w-5" /><span className="font-serif text-lg">Phone</span></div>
-              <p className="mt-2 text-sm text-muted-foreground">+234 000 000 0000</p>
+              <a href="tel:+447962692419" className="mt-2 block text-sm text-muted-foreground hover:text-primary">+44 07962 692419</a>
             </div>
             <div className="rounded-2xl border border-border bg-card p-6">
               <div className="flex items-center gap-3 text-primary"><MapPin className="h-5 w-5" /><span className="font-serif text-lg">Based in</span></div>
-              <p className="mt-2 text-sm text-muted-foreground">Port Harcourt, Nigeria, serving audiences worldwide.</p>
+              <p className="mt-2 text-sm text-muted-foreground">Durham, United Kingdom, serving audiences worldwide.</p>
             </div>
           </div>
 
