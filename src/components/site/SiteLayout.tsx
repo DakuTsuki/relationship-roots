@@ -103,7 +103,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               <a href="#" aria-label="Instagram" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Instagram className="h-4 w-4" /></a>
               <a href="#" aria-label="Facebook" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Facebook className="h-4 w-4" /></a>
               <a href="#" aria-label="YouTube" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Youtube className="h-4 w-4" /></a>
-              <a href="mailto:hello@lifeandrelationshipmatters.com" aria-label="Email" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Mail className="h-4 w-4" /></a>
+              <a href="mailto:info@lifeandrelationshipmatters.com" aria-label="Email" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Mail className="h-4 w-4" /></a>
             </div>
           </div>
           <div>
