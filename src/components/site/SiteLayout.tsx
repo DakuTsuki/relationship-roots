@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { Menu, X, Mail, Instagram, Facebook, Youtube } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logoAsset from "@/assets/logo-lrm.jpg.asset.json";
+const logo = logoAsset.url;
 
 const navLinks = [
   { to: "/", label: "Home" },
@@ -102,7 +103,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               <a href="#" aria-label="Instagram" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Instagram className="h-4 w-4" /></a>
               <a href="#" aria-label="Facebook" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Facebook className="h-4 w-4" /></a>
               <a href="#" aria-label="YouTube" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Youtube className="h-4 w-4" /></a>
-              <a href="mailto:hello@lifeandrelationshipmatters.com" aria-label="Email" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Mail className="h-4 w-4" /></a>
+              <a href="mailto:info@lifeandrelationshipmatters.com" aria-label="Email" className="rounded-full bg-primary-foreground/10 p-2 hover:bg-primary-foreground/20"><Mail className="h-4 w-4" /></a>
             </div>
           </div>
           <div>
@@ -127,7 +128,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         <div className="border-t border-primary-foreground/10">
           <div className="container-prose flex flex-col gap-2 py-5 text-xs text-primary-foreground/60 sm:flex-row sm:items-center sm:justify-between">
             <div>© {new Date().getFullYear()} Life &amp; Relationship Matters. All rights reserved.</div>
-            <div>hello@lifeandrelationshipmatters.com</div>
+            <div>info@lifeandrelationshipmatters.com · +44 07962 692419 · Durham, UK</div>
           </div>
         </div>
       </footer>

@@ -6,6 +6,7 @@ export type Book = {
   tagline: string;
   description: string;
   price: number; // NGN
+  coverKey?: string;
 };
 
 export const BOOKS: Book[] = [
@@ -14,20 +15,22 @@ export const BOOKS: Book[] = [
     stage: 1,
     stageName: "Prepare",
     title: "101 Uncommon Love Codes for Singles",
-    tagline: "Wisdom to prepare your heart before you say yes.",
+    tagline: "Wisdom every single person should know before love begins.",
     description:
-      "A companion for singles who want to enter relationships with clarity, character, and confidence.",
+      "This isn't just a guide, it's a roadmap for your heart. Discover the uncommon codes that unlock wisdom about relationships, self-discovery, and preparing for love before it even begins.",
     price: 7500,
+    coverKey: "101-love-codes",
   },
   {
     slug: "30-red-flags",
     stage: 2,
     stageName: "Discern",
-    title: "30 Red Flags You Should Never Ignore",
+    title: "30 Red Flags You Should Never Ignore in a Relationship",
     tagline: "Spot the signs before they cost you a lifetime.",
     description:
-      "A practical field guide to the warning signs that matter, and what to do when you see them.",
+      "A practical field guide to the 30 warning signs no one should ignore, and what to do wisely when you see them.",
     price: 6500,
+    coverKey: "30-red-flags",
   },
   {
     slug: "50-questions-before-marriage",
@@ -44,30 +47,33 @@ export const BOOKS: Book[] = [
     stage: 4,
     stageName: "Communicate",
     title: "The Unlocked: What You Were Never Taught About Difficult Conversations",
-    tagline: "Turn hard talks into deeper connection.",
+    tagline: "Learn how to speak without destroying connection.",
     description:
-      "A modern playbook for the honest conversations no one prepared you to have.",
+      "A groundbreaking playbook for the honest conversations no one prepared you for, so you can express yourself clearly, listen deeply, heal after conflict, and rebuild trust one conversation at a time.",
     price: 9000,
+    coverKey: "the-unlocked",
   },
   {
     slug: "from-heartbreak-to-wholeness",
     stage: 5,
     stageName: "Heal",
     title: "From Heartbreak to Wholeness",
-    tagline: "A gentle path back to yourself.",
+    tagline: "How to heal, rebuild, and rediscover yourself after heartbreak.",
     description:
-      "Move through grief, rebuild identity, and reopen your heart with wisdom and grace.",
+      "A gentle, wise path back to yourself, move through grief, rebuild your identity, and reopen your heart with grace.",
     price: 8500,
+    coverKey: "heartbreak-wholeness",
   },
   {
     slug: "7-foundations-healthy-marriage",
     stage: 6,
     stageName: "Build",
-    title: "The 7 Foundations for a Healthy Marriage",
-    tagline: "Build a marriage that can hold real life.",
+    title: "The 7 Foundations for a Successful Marriage",
+    tagline: "The wisdom most people discover too late. A simple guide to building love that lasts.",
     description:
-      "The seven non-negotiable foundations every couple needs to build a marriage that lasts.",
+      "Discover the seven essential pillars of a thriving relationship, from communication and intimacy to shared values and conflict resolution. Timeless principles and practical steps to cultivate a deep, enduring love.",
     price: 9500,
+    coverKey: "7-foundations",
   },
 ];
 

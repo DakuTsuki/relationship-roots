@@ -3,6 +3,7 @@ import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import heroImg from "../assets/hero.jpg";
 import founderImg from "../assets/founder.jpg";
+import leadCoachAsset from "../assets/lead-coach.jpg.asset.json";
 import { SERVICES, ROADMAP, AUDIENCES, WHY_US } from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
@@ -247,18 +248,33 @@ function Home() {
 
       {/* Blog / Podcast teaser */}
       <section className="bg-secondary/50 py-20">
-        <div className="container-prose flex flex-col items-center gap-6 text-center">
-          <div className="eyebrow">Learn, Grow &amp; Stay Inspired</div>
-          <h2 className="max-w-2xl font-serif text-4xl text-foreground">
-            New writing and conversations, every week.
-          </h2>
-          <div className="mt-2 flex flex-wrap justify-center gap-3">
-            <Link to="/blog" className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90">
-              Read the Blog
-            </Link>
-            <Link to="/blog" className="rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent">
-              Listen to the Podcast
-            </Link>
+        <div className="container-prose grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+          <div className="relative order-2 lg:order-1">
+            <div className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-primary/10 blur-2xl" />
+            <img
+              src={leadCoachAsset.url}
+              alt="Praise Iworima, Lead Coach at Life & Relationship Matters Academy"
+              loading="lazy"
+              className="w-full rounded-3xl object-cover shadow-elegant"
+            />
+          </div>
+          <div className="order-1 lg:order-2">
+            <div className="eyebrow">Learn, Grow &amp; Stay Inspired</div>
+            <h2 className="mt-3 font-serif text-4xl text-foreground">
+              New writing and conversations, every week.
+            </h2>
+            <p className="mt-4 text-muted-foreground">
+              From the studio of the Life &amp; Relationship Matters Academy, honest teaching
+              and coaching to help you build love that truly lasts.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link to="/blog" className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90">
+                Read the Blog
+              </Link>
+              <Link to="/blog" className="rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent">
+                Listen to the Podcast
+              </Link>
+            </div>
           </div>
         </div>
       </section>
