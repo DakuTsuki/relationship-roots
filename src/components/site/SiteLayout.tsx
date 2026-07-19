@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { Menu, X, Mail, Instagram, Facebook, Youtube } from "lucide-react";
-import logoAsset from "@/assets/logo-lrm.jpg.asset.json";
+import logoAsset from "@/assets/logo-lrm-v2.png.asset.json";
 const logo = logoAsset.url;
 
 const navLinks = [
