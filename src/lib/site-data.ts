@@ -7,6 +7,7 @@ export type Book = {
   description: string;
   price: number; // NGN
   coverKey?: string;
+  selarUrl?: string;
 };
 
 export const BOOKS: Book[] = [
@@ -20,6 +21,7 @@ export const BOOKS: Book[] = [
       "This isn't just a guide, it's a roadmap for your heart. Discover the uncommon codes that unlock wisdom about relationships, self-discovery, and preparing for love before it even begins.",
     price: 7500,
     coverKey: "101-love-codes",
+    selarUrl: "https://selar.com/v384y82227",
   },
   {
     slug: "30-red-flags",
@@ -52,6 +54,7 @@ export const BOOKS: Book[] = [
       "A groundbreaking playbook for the honest conversations no one prepared you for, so you can express yourself clearly, listen deeply, heal after conflict, and rebuild trust one conversation at a time.",
     price: 9000,
     coverKey: "the-unlocked",
+    selarUrl: "https://selar.com/673t745143",
   },
   {
     slug: "from-heartbreak-to-wholeness",
@@ -74,6 +77,7 @@ export const BOOKS: Book[] = [
       "Discover the seven essential pillars of a thriving relationship, from communication and intimacy to shared values and conflict resolution. Timeless principles and practical steps to cultivate a deep, enduring love.",
     price: 9500,
     coverKey: "7-foundations",
+    selarUrl: "https://selar.com/5634xec335",
   },
 ];
 

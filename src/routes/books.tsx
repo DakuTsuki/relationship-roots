@@ -113,13 +113,15 @@ function Books() {
                   <p className="mt-3 flex-1 text-sm text-muted-foreground">{b.description}</p>
                   <div className="mt-6 flex items-center justify-between">
                     <div className="font-serif text-xl text-foreground">{formatNaira(b.price)}</div>
-                    <button
+                    <a
+                      href={b.selarUrl ?? "https://selar.com"}
+                      target="_blank"
+                      rel="noreferrer"
                       className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90"
-                      onClick={() => alert("Checkout integration (Paystack / Flutterwave), add API keys in src/lib/payments.ts")}
                     >
                       <ShoppingBag className="h-4 w-4" />
                       Buy Now
-                    </button>
+                    </a>
                   </div>
                 </div>
               </article>
