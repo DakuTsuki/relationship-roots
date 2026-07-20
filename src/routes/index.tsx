@@ -3,7 +3,7 @@ import { ArrowRight, Check, Sparkles } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import heroImg from "../assets/hero.jpg";
 import founderImg from "../assets/founder.jpg";
-import leadCoachAsset from "../assets/lead-coach.jpg.asset.json";
+import leadCoachImg from "../assets/lead-coach.jpg";
 import { SERVICES, ROADMAP, AUDIENCES, WHY_US } from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
@@ -252,7 +252,7 @@ function Home() {
           <div className="relative order-2 lg:order-1">
             <div className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-primary/10 blur-2xl" />
             <img
-              src={leadCoachAsset.url}
+              src={leadCoachImg}
               alt="Praise Iworima, Lead Coach at Life & Relationship Matters Academy"
               loading="lazy"
               className="w-full rounded-3xl object-cover shadow-elegant"
