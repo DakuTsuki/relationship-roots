@@ -2,9 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Download, FileText, PlayCircle } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
-import videoAsset from "../assets/videos/relationship-matters-video.mp4.asset.json";
 
-const videoUrl = `https://id-preview--cf544fa9-6f19-464c-bdc4-986204f9697a.lovable.app${videoAsset.url}`;
+const videoUrl = "/videos/relationship-matters-video.mp4";
 
 export const Route = createFileRoute("/resources")({
   head: () => ({
