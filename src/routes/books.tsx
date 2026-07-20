@@ -3,18 +3,18 @@ import { useMemo, useState } from "react";
 import { BookOpen, ShoppingBag } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import { BOOKS } from "../lib/site-data";
-import cover101 from "../assets/books/101-love-codes.jpg.asset.json";
-import cover30 from "../assets/books/30-red-flags.jpg.asset.json";
-import coverUnlocked from "../assets/books/the-unlocked.jpg.asset.json";
-import coverHeartbreak from "../assets/books/heartbreak-wholeness.jpg.asset.json";
-import cover7 from "../assets/books/7-foundations.jpg.asset.json";
+import cover101 from "../assets/books/101-love-codes.jpg";
+import cover30 from "../assets/books/30-red-flags.jpg";
+import coverUnlocked from "../assets/books/the-unlocked.jpg";
+import coverHeartbreak from "../assets/books/heartbreak-wholeness.jpg";
+import cover7 from "../assets/books/7-foundations.jpg";
 
 const COVER_MAP: Record<string, string> = {
-  "101-love-codes": cover101.url,
-  "30-red-flags": cover30.url,
-  "the-unlocked": coverUnlocked.url,
-  "heartbreak-wholeness": coverHeartbreak.url,
-  "7-foundations": cover7.url,
+  "101-love-codes": cover101,
+  "30-red-flags": cover30,
+  "the-unlocked": coverUnlocked,
+  "heartbreak-wholeness": coverHeartbreak,
+  "7-foundations": cover7,
 };
 
 export const Route = createFileRoute("/books")({
