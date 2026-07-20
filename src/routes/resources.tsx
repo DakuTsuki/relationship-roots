@@ -2,8 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Download, FileText, PlayCircle } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
-
-const videoUrl = "/videos/relationship-matters-video.mp4";
+import videoUrl from "../assets/videos/relationship-matters-video.mp4";
 
 export const Route = createFileRoute("/resources")({
   head: () => ({
