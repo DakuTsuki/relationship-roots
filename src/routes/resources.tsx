@@ -47,13 +47,13 @@ function Resources() {
 
       <section className="container-prose py-16">
         <div className="mb-14 grid gap-8 rounded-3xl border border-border bg-card p-6 shadow-soft lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:p-8">
-          <div className="overflow-hidden rounded-2xl bg-primary">
+          <div className="overflow-hidden rounded-2xl bg-black">
             <video
               src={videoUrl}
               controls
               playsInline
               preload="metadata"
-              className="aspect-video w-full bg-primary object-cover"
+              className="h-auto max-h-[70vh] w-full bg-black object-contain"
             />
           </div>
           <div>

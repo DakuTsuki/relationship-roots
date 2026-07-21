@@ -5,6 +5,7 @@ import { SiteLayout } from "../components/site/SiteLayout";
 import { BOOKS } from "../lib/site-data";
 import cover101 from "../assets/books/101-love-codes.jpg";
 import cover30 from "../assets/books/30-red-flags.jpg";
+import cover50 from "../assets/books/50-questions.jpg";
 import coverUnlocked from "../assets/books/the-unlocked.jpg";
 import coverHeartbreak from "../assets/books/heartbreak-wholeness.jpg";
 import cover7 from "../assets/books/7-foundations.jpg";
@@ -12,6 +13,7 @@ import cover7 from "../assets/books/7-foundations.jpg";
 const COVER_MAP: Record<string, string> = {
   "101-love-codes": cover101,
   "30-red-flags": cover30,
+  "50-questions": cover50,
   "the-unlocked": coverUnlocked,
   "heartbreak-wholeness": coverHeartbreak,
   "7-foundations": cover7,

@@ -43,6 +43,7 @@ export const BOOKS: Book[] = [
     description:
       "Fifty carefully crafted questions every couple must talk through before saying 'I do.'",
     price: 8000,
+    coverKey: "50-questions",
   },
   {
     slug: "the-unlocked",
