@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Download, FileText, PlayCircle } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import videoUrl from "../assets/videos/relationship-matters-video.mp4";
+import video2Asset from "../assets/videos/relationship-matters-2.mp4.asset.json";
 
 export const Route = createFileRoute("/resources")({
   head: () => ({
@@ -46,26 +47,26 @@ function Resources() {
       </section>
 
       <section className="container-prose py-16">
-        <div className="mb-14 grid gap-8 rounded-3xl border border-border bg-card p-6 shadow-soft lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:p-8">
-          <div className="overflow-hidden rounded-2xl bg-black">
-            <video
-              src={videoUrl}
-              controls
-              playsInline
-              preload="metadata"
-              className="h-auto max-h-[70vh] w-full bg-black object-contain"
-            />
-          </div>
-          <div>
-            <div className="eyebrow flex items-center gap-2"><PlayCircle className="h-4 w-4" /> Video Library</div>
+        <div className="mb-14 rounded-3xl border border-border bg-card p-6 shadow-soft lg:p-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <div className="eyebrow flex items-center justify-center gap-2"><PlayCircle className="h-4 w-4" /> Video Library</div>
             <h2 className="mt-3 font-serif text-3xl leading-tight text-foreground">
               Short teachings for wiser relationship decisions.
             </h2>
             <p className="mt-4 text-sm text-muted-foreground">
-              Watch practical relationship and personal-growth videos from Engr. Praise Iworima, then explore the free guides below.
+              Watch practical relationship and personal-growth videos from Praise Iworima, then explore the free guides below.
             </p>
           </div>
+          <div className="mt-8 grid gap-6 lg:grid-cols-2">
+            <div className="overflow-hidden rounded-2xl bg-black">
+              <video src={videoUrl} controls playsInline preload="metadata" className="h-auto max-h-[70vh] w-full bg-black object-contain" />
+            </div>
+            <div className="overflow-hidden rounded-2xl bg-black">
+              <video src={video2Asset.url} controls playsInline preload="metadata" className="h-auto max-h-[70vh] w-full bg-black object-contain" />
+            </div>
+          </div>
         </div>
+
 
         {!unlocked && (
           <form
