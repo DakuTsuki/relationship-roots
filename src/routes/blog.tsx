@@ -1,6 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Headphones, Mic } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
+import blogPrepare from "../assets/blog/prepare.jpg";
+import blogDiscern from "../assets/blog/discern.jpg";
+import blogDecide from "../assets/blog/decide.jpg";
+import blogCommunicate from "../assets/blog/communicate.jpg";
+import blogHeal from "../assets/blog/heal.jpg";
+import blogBuild from "../assets/blog/build.jpg";
 
 export const Route = createFileRoute("/blog")({
   head: () => ({
@@ -19,12 +25,12 @@ export const Route = createFileRoute("/blog")({
 });
 
 const POSTS = [
-  { title: "The Question Every Single Should Answer Before Dating", cat: "Prepare", date: "Aug 12, 2026", excerpt: "Before you look for the right person, become the right person. Here's where to start." },
-  { title: "5 Red Flags That Look Like Love", cat: "Discern", date: "Aug 5, 2026", excerpt: "Some warning signs wear a very convincing costume. Learn to see through them." },
-  { title: "How to Have the Money Conversation Before You Marry", cat: "Decide", date: "Jul 28, 2026", excerpt: "A step-by-step script for the talk most couples avoid, and shouldn't." },
-  { title: "The Truth About Difficult Conversations in Marriage", cat: "Communicate", date: "Jul 20, 2026", excerpt: "What's really happening when a small disagreement becomes a big fight." },
-  { title: "From Heartbreak to Wholeness: A 90-Day Path", cat: "Heal", date: "Jul 12, 2026", excerpt: "Grief has a shape. Here is a gentle framework for moving through it." },
-  { title: "The 7 Foundations Every Healthy Marriage Needs", cat: "Build", date: "Jul 4, 2026", excerpt: "Skip one of these and everything else becomes twice as hard." },
+  { title: "The Question Every Single Should Answer Before Dating", cat: "Prepare", date: "Aug 12, 2026", excerpt: "Before you look for the right person, become the right person. Here's where to start.", image: blogPrepare },
+  { title: "5 Red Flags That Look Like Love", cat: "Discern", date: "Aug 5, 2026", excerpt: "Some warning signs wear a very convincing costume. Learn to see through them.", image: blogDiscern },
+  { title: "How to Have the Money Conversation Before You Marry", cat: "Decide", date: "Jul 28, 2026", excerpt: "A step-by-step script for the talk most couples avoid, and shouldn't.", image: blogDecide },
+  { title: "The Truth About Difficult Conversations in Marriage", cat: "Communicate", date: "Jul 20, 2026", excerpt: "What's really happening when a small disagreement becomes a big fight.", image: blogCommunicate },
+  { title: "From Heartbreak to Wholeness: A 90-Day Path", cat: "Heal", date: "Jul 12, 2026", excerpt: "Grief has a shape. Here is a gentle framework for moving through it.", image: blogHeal },
+  { title: "The 7 Foundations Every Healthy Marriage Needs", cat: "Build", date: "Jul 4, 2026", excerpt: "Skip one of these and everything else becomes twice as hard.", image: blogBuild },
 ];
 
 
@@ -47,7 +53,7 @@ function Blog() {
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {POSTS.map((p) => (
             <article key={p.title} className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card transition hover:shadow-soft">
-              <div className="aspect-[16/10] w-full bg-gradient-to-br from-accent to-secondary" />
+              <img src={p.image} alt={p.title} loading="lazy" className="aspect-[16/10] w-full object-cover" />
               <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.2em]">
                   <span className="text-primary">{p.cat}</span>
