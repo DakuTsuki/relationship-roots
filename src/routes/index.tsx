@@ -1,12 +1,34 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Check, Sparkles } from "lucide-react";
+import { ArrowRight, Check, Sparkles, Mic } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
 import heroImg from "../assets/hero.jpg";
 import founderImg from "../assets/founder.jpg";
 import leadCoachImg from "../assets/lead-coach.jpg";
-import { SERVICES, ROADMAP, AUDIENCES, WHY_US } from "../lib/site-data";
+import {
+  SERVICES,
+  ROADMAP,
+  AUDIENCE_SEGMENTS,
+  WHY_US,
+  SPEAKING_TOPICS,
+  SPEAKING_VENUES,
+} from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Life & Relationship Matters | Build Relationships That Last" },
+      {
+        name: "description",
+        content:
+          "Healthy relationships don't happen by accident. Life & Relationship Matters helps individuals, couples, and families build healthier relationships and make wiser decisions through practical teaching and proven frameworks.",
+      },
+      { property: "og:title", content: "Life & Relationship Matters" },
+      {
+        property: "og:description",
+        content: "Every healthy relationship begins with one wise decision.",
+      },
+    ],
+  }),
   component: Home,
 });
 
@@ -18,17 +40,18 @@ function Home() {
         <div className="container-prose grid gap-12 py-16 md:py-24 lg:grid-cols-2 lg:items-center">
           <div>
             <div className="eyebrow">Life &amp; Relationship Matters</div>
-            <h1 className="mt-4 font-serif text-4xl leading-[1.05] text-foreground sm:text-5xl lg:text-6xl">
-              Timeless Wisdom.
-              <br />
-              Healthier Relationships.
-              <br />
-              <span className="text-primary">Better Living.</span>
+            <h1 className="mt-4 font-serif text-4xl leading-[1.05] text-foreground sm:text-5xl lg:text-[3.5rem]">
+              Healthy Relationships Don't Happen By Accident.{" "}
+              <span className="text-primary">They Are Built With Wisdom.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-              Helping you build healthier relationships, make wiser decisions, and live a
-              more fulfilling life through practical wisdom, honest conversations, and
-              intentional personal growth.
+              Life &amp; Relationship Matters helps individuals, couples, and families
+              build healthier relationships, make wiser decisions, and create a more
+              fulfilling life through practical teaching, honest conversations, and
+              proven relationship frameworks.
+            </p>
+            <p className="mt-4 max-w-lg font-serif text-lg italic text-foreground/80">
+              Because every healthy relationship begins with one wise decision.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -42,12 +65,9 @@ function Home() {
                 to="/contact"
                 className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-background px-6 py-3 text-sm font-medium text-primary hover:bg-accent"
               >
-                Book a Speaking Engagement
+                Book Praise To Speak
               </Link>
             </div>
-            <p className="mt-8 max-w-lg font-serif text-lg italic text-foreground/80">
-              “Because every healthy relationship begins with one wise decision.”
-            </p>
           </div>
           <div className="relative">
             <div className="absolute -inset-6 -z-10 rounded-[3rem] bg-gold/25 blur-2xl" />
@@ -71,18 +91,22 @@ function Home() {
         </div>
       </section>
 
-      {/* Welcome */}
+      {/* Introduction */}
       <section className="container-prose py-20 text-center">
         <div className="eyebrow">Welcome</div>
         <h2 className="mx-auto mt-3 max-w-3xl font-serif text-3xl leading-tight text-foreground sm:text-4xl">
-          Healthy relationships don't happen by chance. They are built, with wisdom,
-          intention, and honest work.
+          Relationships Are Built, Not Found.
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-muted-foreground">
-          Life &amp; Relationship Matters exists to help you learn the skills, mindsets,
-          and truths that make love, marriage, and personal growth thrive. Whether you're
-          single, dating, engaged, married, or healing, there is a wiser next step, and
-          we'll walk it with you.
+          Every relationship journey has a next wise step. Whether you are preparing for
+          love, navigating dating, strengthening your marriage, rebuilding after
+          heartbreak, or simply becoming a better version of yourself, you need more than
+          feelings, you need wisdom.
+        </p>
+        <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
+          At Life &amp; Relationship Matters, we provide practical tools, honest
+          conversations, and transformational resources to help you build relationships
+          that last.
         </p>
       </section>
 
@@ -92,11 +116,11 @@ function Home() {
           {[
             {
               tag: "Our Vision",
-              body: "To raise a generation of individuals and couples equipped with the wisdom to build healthy, lasting, and fulfilling relationships.",
+              body: "To raise a generation of people who build healthier relationships, make wiser decisions, and create families that flourish for generations.",
             },
             {
               tag: "Our Mission",
-              body: "To educate, coach, and inspire people to make wiser decisions in love, marriage, and life, through practical teaching, honest conversation, and intentional growth.",
+              body: "To equip individuals, couples, and communities with practical wisdom, transformational teaching, and proven relationship frameworks that inspire lasting growth in love, marriage, and life.",
             },
           ].map((c) => (
             <div key={c.tag} className="rounded-3xl border border-border bg-card p-8 shadow-soft">
@@ -105,13 +129,21 @@ function Home() {
             </div>
           ))}
         </div>
+        <div className="container-prose mt-6">
+          <div className="rounded-3xl border border-gold/40 bg-gold/10 p-8 text-center">
+            <div className="eyebrow text-primary">Our Brand Promise</div>
+            <p className="mt-3 font-serif text-2xl italic text-foreground">
+              Every healthy relationship begins with one wise decision.
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* Services */}
       <section className="container-prose py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <div className="eyebrow">Our Services</div>
-          <h2 className="mt-3 font-serif text-4xl text-foreground">Wisdom, delivered every way you learn.</h2>
+          <div className="eyebrow">How We Help</div>
+          <h2 className="mt-3 font-serif text-4xl text-foreground">How We Help You Grow</h2>
         </div>
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s) => (
@@ -124,32 +156,42 @@ function Home() {
         </div>
       </section>
 
-      {/* Roadmap teaser */}
+      {/* Roadmap teaser — the signature IP */}
       <section className="bg-primary py-24 text-primary-foreground">
         <div className="container-prose">
-          <div className="mx-auto max-w-2xl text-center">
-            <div className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">The Relationship Roadmap™</div>
-            <h2 className="mt-3 font-serif text-4xl">One Journey. Six Essential Stages.</h2>
-            <p className="mt-4 text-primary-foreground/75">
-              A guided path from preparation to a marriage that truly lasts.
+          <div className="mx-auto max-w-3xl text-center">
+            <div className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+              The Relationship Roadmap™
+            </div>
+            <h2 className="mt-3 font-serif text-4xl leading-tight md:text-5xl">
+              One Framework. Six Essential Stages. A Lifetime Of Better Decisions.
+            </h2>
+            <p className="mt-5 text-primary-foreground/80">
+              Healthy relationships are built through intentional growth. The Relationship
+              Roadmap™ is a practical journey through the key stages of relationship
+              development, from preparing yourself for love to building a marriage that
+              stands the test of time.
+            </p>
+            <p className="mt-3 font-serif text-lg italic text-gold">
+              You're not buying six books. You're beginning one transformational journey.
             </p>
           </div>
           <ol className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {ROADMAP.map((r) => (
-              <li key={r.stage} className="group relative rounded-2xl border border-primary-foreground/15 bg-primary-foreground/[0.04] p-6 transition hover:bg-primary-foreground/[0.08]">
+              <li
+                key={r.stage}
+                className="group relative rounded-2xl border border-primary-foreground/15 bg-primary-foreground/[0.04] p-6 transition hover:bg-primary-foreground/[0.08]"
+              >
                 <div className="flex items-center gap-3 text-gold">
                   <span className="grid h-9 w-9 place-items-center rounded-full border border-gold/60 font-serif text-sm">
                     {String(r.stage).padStart(2, "0")}
                   </span>
-                  <span className="text-xs font-semibold uppercase tracking-[0.2em]">{r.name}</span>
+                  <span className="text-xs font-semibold uppercase tracking-[0.2em]">
+                    Stage {r.stage}, {r.name}
+                  </span>
                 </div>
                 <div className="mt-4 font-serif text-lg leading-snug">{r.book}</div>
-                <Link
-                  to="/books"
-                  className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-gold hover:underline"
-                >
-                  View the book <ArrowRight className="h-3 w-3" />
-                </Link>
+                <p className="mt-2 text-sm text-primary-foreground/70">{r.promise}</p>
               </li>
             ))}
           </ol>
@@ -158,7 +200,7 @@ function Home() {
               to="/roadmap"
               className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-medium text-gold-foreground hover:opacity-90"
             >
-              Walk the full roadmap
+              Begin Your Relationship Journey
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -167,25 +209,24 @@ function Home() {
 
       {/* Who we serve */}
       <section className="container-prose py-24">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:items-center">
-          <div>
-            <div className="eyebrow">Who We Serve</div>
-            <h2 className="mt-3 font-serif text-4xl text-foreground">Wherever you are, there is a next wise step.</h2>
-            <p className="mt-4 text-muted-foreground">
-              Our teaching, coaching, and resources are shaped for the seasons and
-              communities that need them most.
-            </p>
-          </div>
-          <div className="grid gap-3 sm:grid-cols-2">
-            {AUDIENCES.map((a) => (
-              <div key={a} className="flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-3">
-                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-primary/10 text-primary">
-                  <Check className="h-3.5 w-3.5" />
+        <div className="mx-auto max-w-2xl text-center">
+          <div className="eyebrow">Who We Serve</div>
+          <h2 className="mt-3 font-serif text-4xl text-foreground">
+            There Is A Wise Next Step For Every Relationship Season
+          </h2>
+        </div>
+        <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {AUDIENCE_SEGMENTS.map((a) => (
+            <div key={a.title} className="rounded-2xl border border-border bg-card p-7">
+              <div className="flex items-center gap-3">
+                <span className="grid h-8 w-8 place-items-center rounded-full bg-primary/10 text-primary">
+                  <Check className="h-4 w-4" />
                 </span>
-                <span className="text-sm text-foreground">{a}</span>
+                <h3 className="font-serif text-xl text-foreground">{a.title}</h3>
               </div>
-            ))}
-          </div>
+              <p className="mt-3 text-sm text-muted-foreground">{a.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -194,7 +235,9 @@ function Home() {
         <div className="container-prose">
           <div className="mx-auto max-w-2xl text-center">
             <div className="eyebrow">Why Choose Us</div>
-            <h2 className="mt-3 font-serif text-4xl text-foreground">A voice you can trust for the biggest decisions of your life.</h2>
+            <h2 className="mt-3 font-serif text-4xl text-foreground">
+              Why People Choose Life &amp; Relationship Matters
+            </h2>
           </div>
           <div className="mt-14 grid gap-6 md:grid-cols-3 lg:grid-cols-5">
             {WHY_US.map((w, i) => (
@@ -215,7 +258,7 @@ function Home() {
             <div className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-primary/10 blur-2xl" />
             <img
               src={founderImg}
-              alt="Engr. Praise Iworima, Founder"
+              alt="Praise Iworima, Founder of Life & Relationship Matters"
               width={900}
               height={1100}
               loading="lazy"
@@ -223,32 +266,97 @@ function Home() {
             />
           </div>
           <div>
-            <div className="eyebrow">Meet the Founder</div>
-            <h2 className="mt-3 font-serif text-4xl text-foreground">Engr. Praise Iworima</h2>
+            <div className="eyebrow">Meet The Founder</div>
+            <h2 className="mt-3 font-serif text-4xl text-foreground">Meet Praise Iworima</h2>
             <p className="mt-2 text-sm uppercase tracking-widest text-muted-foreground">
-              Relationship Educator, Speaker, Author
+              Relationship Educator · Author · Speaker
             </p>
             <p className="mt-6 text-muted-foreground">
-              With over 15 years of leadership in Nigeria's power sector and a Master's in
-              Engineering Management from Northumbria University (UK), Praise brings the
-              same clarity, structure, and integrity to relationships that she brought to
-              engineering. Married for over 20 years and former host of “Praiselife Line,”
-              she is currently developing the Life &amp; Relationship Matters Academy.
+              For over 20 years, Praise Iworima has experienced the realities of building a
+              marriage, leading people, and helping others navigate important life
+              decisions. With a background in engineering leadership and a Master's degree
+              in Engineering Management from Northumbria University, she brings a unique
+              approach to relationships, combining structure, wisdom, practical tools, and
+              compassionate conversations.
             </p>
-            <Link
-              to="/about"
-              className="mt-8 inline-flex items-center gap-2 rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent"
-            >
-              Read the full story
-              <ArrowRight className="h-4 w-4" />
-            </Link>
+            <p className="mt-4 text-muted-foreground">
+              She is the founder of Life &amp; Relationship Matters and creator of The
+              Relationship Roadmap™, a framework designed to help individuals and couples
+              build healthier relationships through intentional growth and wiser decisions.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link
+                to="/about"
+                className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90"
+              >
+                Read Praise's Story
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent"
+              >
+                Invite Praise To Speak
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Speaking */}
+      <section className="bg-secondary/50 py-24">
+        <div className="container-prose">
+          <div className="mx-auto max-w-2xl text-center">
+            <div className="eyebrow flex items-center justify-center gap-2">
+              <Mic className="h-4 w-4" /> Speaking &amp; Workshops
+            </div>
+            <h2 className="mt-3 font-serif text-4xl text-foreground">
+              Bring Life &amp; Relationship Matters To Your Audience
+            </h2>
+            <p className="mt-4 text-muted-foreground">
+              Praise delivers practical and inspiring talks that help people understand
+              themselves, communicate better, and build stronger relationships.
+            </p>
+          </div>
+          <div className="mt-12 grid gap-6 lg:grid-cols-2">
+            <div className="rounded-2xl border border-border bg-card p-8">
+              <h3 className="font-serif text-xl text-foreground">Speaking Topics Include</h3>
+              <ul className="mt-5 space-y-3">
+                {SPEAKING_TOPICS.map((t) => (
+                  <li key={t} className="flex items-start gap-3 text-sm text-foreground/80">
+                    <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/10 text-primary">
+                      <Check className="h-3 w-3" />
+                    </span>
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-8">
+              <h3 className="font-serif text-xl text-foreground">Suitable For</h3>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {SPEAKING_VENUES.map((v) => (
+                  <li key={v} className="flex items-center gap-3 text-sm text-foreground/80">
+                    <span className="text-gold">✓</span>
+                    {v}
+                  </li>
+                ))}
+              </ul>
+              <Link
+                to="/contact"
+                className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90"
+              >
+                Book A Speaking Engagement
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Blog / Podcast teaser */}
-      <section className="bg-secondary/50 py-20">
-        <div className="container-prose grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+      <section className="container-prose py-20">
+        <div className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-center">
           <div className="relative order-2 lg:order-1">
             <div className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-primary/10 blur-2xl" />
             <img
@@ -279,21 +387,34 @@ function Home() {
         </div>
       </section>
 
-      {/* Newsletter */}
-      <section className="container-prose py-24">
+      {/* Lead magnet */}
+      <section className="container-prose py-16">
         <div className="rounded-[2rem] bg-primary p-10 text-primary-foreground md:p-14">
           <div className="grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-center">
             <div>
-              <div className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Join Our Community</div>
-              <h2 className="mt-3 font-serif text-3xl md:text-4xl">Wisdom for wiser decisions, in your inbox.</h2>
+              <div className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+                Join Our Community
+              </div>
+              <h2 className="mt-3 font-serif text-3xl md:text-4xl">
+                Start Your Relationship Growth Journey Today
+              </h2>
               <p className="mt-3 text-primary-foreground/75">
-                Weekly reflections, tools, and early access to new books and courses.
+                Get practical relationship tools delivered directly to your inbox:
               </p>
+              <ul className="mt-4 space-y-2 text-sm text-primary-foreground/85">
+                {[
+                  "Free Relationship Checklist",
+                  "Dating Wisdom Guide",
+                  "Communication Tips",
+                  "Early access to new books and courses",
+                ].map((i) => (
+                  <li key={i} className="flex items-center gap-2">
+                    <span className="text-gold">✓</span> {i}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <form
-              onSubmit={(e) => e.preventDefault()}
-              className="flex flex-col gap-3 sm:flex-row"
-            >
+            <form onSubmit={(e) => e.preventDefault()} className="flex flex-col gap-3">
               <input
                 type="email"
                 required
@@ -304,7 +425,7 @@ function Home() {
                 type="submit"
                 className="rounded-full bg-gold px-6 py-3 text-sm font-medium text-gold-foreground hover:opacity-90"
               >
-                Subscribe
+                Send Me The Free Resources
               </button>
             </form>
           </div>
@@ -314,16 +435,23 @@ function Home() {
       {/* Final CTA */}
       <section className="container-prose pb-24">
         <div className="rounded-[2rem] border border-border bg-cream p-10 text-center md:p-16">
-          <div className="eyebrow">Ready to Begin?</div>
+          <div className="eyebrow">Ready To Begin?</div>
           <h2 className="mx-auto mt-3 max-w-2xl font-serif text-3xl leading-tight text-foreground md:text-4xl">
-            Your next wise decision could change the course of your relationships, and your life.
+            Your Next Wise Decision Could Change Your Relationship Story.
           </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
+            Whether you are preparing, rebuilding, healing, or growing, there is a next
+            step waiting for you.
+          </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link to="/books" className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90">
-              Shop the Books
+              Explore The Books
+            </Link>
+            <Link to="/services" className="rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent">
+              Book Coaching
             </Link>
             <Link to="/contact" className="rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent">
-              Start a Conversation
+              Invite Praise To Speak
             </Link>
           </div>
         </div>

@@ -2,6 +2,7 @@ export type Book = {
   slug: string;
   stage: number;
   stageName: string;
+  stagePromise: string;
   title: string;
   tagline: string;
   description: string;
@@ -15,6 +16,7 @@ export const BOOKS: Book[] = [
     slug: "101-uncommon-love-codes",
     stage: 1,
     stageName: "Prepare",
+    stagePromise: "Before you build a relationship with someone else, you must understand yourself.",
     title: "101 Uncommon Love Codes for Singles",
     tagline: "Wisdom every single person should know before love begins.",
     description:
@@ -27,6 +29,7 @@ export const BOOKS: Book[] = [
     slug: "30-red-flags",
     stage: 2,
     stageName: "Discern",
+    stagePromise: "Learn to recognise unhealthy patterns before they become painful experiences.",
     title: "30 Red Flags You Should Never Ignore in a Relationship",
     tagline: "Spot the signs before they cost you a lifetime.",
     description:
@@ -38,6 +41,7 @@ export const BOOKS: Book[] = [
     slug: "50-questions-before-marriage",
     stage: 3,
     stageName: "Decide",
+    stagePromise: "Make one of life's biggest decisions with wisdom, clarity, and confidence.",
     title: "50 Questions You Should Ask Before Marriage",
     tagline: "The conversations that decide the next 50 years.",
     description:
@@ -49,6 +53,7 @@ export const BOOKS: Book[] = [
     slug: "the-unlocked",
     stage: 4,
     stageName: "Communicate",
+    stagePromise: "Learn the conversations that protect and strengthen relationships.",
     title: "The Unlocked: What You Were Never Taught About Difficult Conversations",
     tagline: "Learn how to speak without destroying connection.",
     description:
@@ -61,6 +66,7 @@ export const BOOKS: Book[] = [
     slug: "from-heartbreak-to-wholeness",
     stage: 5,
     stageName: "Heal",
+    stagePromise: "Transform pain into growth and prepare your heart for a healthier future.",
     title: "From Heartbreak to Wholeness",
     tagline: "How to heal, rebuild, and rediscover yourself after heartbreak.",
     description:
@@ -72,6 +78,7 @@ export const BOOKS: Book[] = [
     slug: "7-foundations-healthy-marriage",
     stage: 6,
     stageName: "Build",
+    stagePromise: "Develop the principles that create lasting love and stronger marriages.",
     title: "The 7 Foundations for a Successful Marriage",
     tagline: "The wisdom most people discover too late. A simple guide to building love that lasts.",
     description:
@@ -85,38 +92,61 @@ export const BOOKS: Book[] = [
 export const ROADMAP = BOOKS.map((b) => ({
   stage: b.stage,
   name: b.stageName,
+  promise: b.stagePromise,
   book: b.title,
   slug: b.slug,
 }));
 
 export const SERVICES = [
-  { icon: "❤️", title: "Relationship Education", desc: "Foundational learning for singles, couples, and communities." },
-  { icon: "🤝", title: "Relationship Coaching", desc: "One-on-one and couple coaching for real breakthroughs." },
-  { icon: "🎤", title: "Speaking Engagements & Workshops", desc: "Keynotes and workshops for churches, schools, and organizations." },
-  { icon: "📚", title: "Books & Digital Resources", desc: "Books, guides, and digital tools grounded in timeless wisdom." },
-  { icon: "💻", title: "Online Learning", desc: "Self-paced courses you can start anywhere, anytime." },
-  { icon: "🌱", title: "Personal Growth & Emotional Wellness", desc: "Programs to help you grow inwardly as you love outwardly." },
-  { icon: "🎓", title: "Life & Relationship Matters Academy", desc: "Coming soon, a home for structured, transformational learning." },
+  {
+    icon: "❤️",
+    title: "Relationship Education",
+    desc: "Gain the knowledge and understanding needed to build healthier relationships from the foundation upward, for singles, couples, families, schools, churches, and communities.",
+  },
+  {
+    icon: "🤝",
+    title: "Relationship Coaching",
+    desc: "Personalised guidance to overcome challenges, improve communication, and create healthier relationship patterns.",
+  },
+  {
+    icon: "🎤",
+    title: "Speaking & Workshops",
+    desc: "Inspiring keynotes and practical workshops that transform conversations around relationships, emotional intelligence, marriage, and personal growth.",
+  },
+  {
+    icon: "📚",
+    title: "Books & Resources",
+    desc: "Practical guides created to help you navigate love, relationships, communication, healing, and personal growth.",
+  },
+  {
+    icon: "💻",
+    title: "Online Learning",
+    desc: "Self-paced courses and digital tools you can start anywhere, anytime.",
+  },
+  {
+    icon: "🎓",
+    title: "Life & Relationship Matters Academy",
+    desc: "A future home for structured learning, courses, and transformational relationship education.",
+  },
 ];
 
-export const AUDIENCES = [
-  "Singles",
-  "Dating Couples",
-  "Engaged Couples",
-  "Married Couples",
-  "Healing from Heartbreak",
-  "Young Professionals",
-  "University Students",
-  "Parents",
-  "Churches, Schools & Organizations",
+export const AUDIENCE_SEGMENTS = [
+  { title: "Singles", desc: "Build self-awareness, emotional maturity, and relationship readiness." },
+  { title: "Dating Couples", desc: "Develop clarity and identify whether your relationship is built on the right foundation." },
+  { title: "Engaged Couples", desc: "Prepare intentionally for a healthy and lasting marriage." },
+  { title: "Married Couples", desc: "Strengthen communication, friendship, intimacy, and partnership." },
+  { title: "Healing From Heartbreak", desc: "Find understanding, healing, and a healthier path forward." },
+  { title: "Organisations & Communities", desc: "Bring practical relationship education to your church, school, workplace, or event." },
 ];
+
+export const AUDIENCES = AUDIENCE_SEGMENTS.map((a) => a.title);
 
 export const WHY_US = [
-  { title: "Warm & Encouraging", desc: "A safe place to grow, no shame, no judgment." },
-  { title: "Honest & Respectful", desc: "Truth spoken with care, always." },
-  { title: "Practical & Actionable", desc: "Frameworks you can use this week." },
-  { title: "Grounded in Integrity", desc: "Values-led, character-first teaching." },
-  { title: "Focused on Transformation", desc: "Lasting change, not quick fixes." },
+  { title: "Wisdom Before Emotion", desc: "Feelings matter, but wisdom must guide decisions." },
+  { title: "Practical Not Theoretical", desc: "Every lesson is designed to be applied in real life." },
+  { title: "Honest Conversations", desc: "We address the topics many people avoid but every relationship needs." },
+  { title: "Values Driven", desc: "We teach with integrity, compassion, and respect." },
+  { title: "Transformation Focused", desc: "The goal is not information. The goal is lasting change." },
 ];
 
 export const CORE_VALUES = [
@@ -128,3 +158,30 @@ export const CORE_VALUES = [
   "Integrity",
   "Lasting Relationships",
 ];
+
+export const SPEAKING_TOPICS = [
+  "Emotional Intelligence In Relationships",
+  "Building Healthy Relationships",
+  "Marriage Preparation",
+  "The Power Of Difficult Conversations",
+  "Healing After Heartbreak",
+  "Communication That Creates Connection",
+  "Building Strong Families",
+];
+
+export const SPEAKING_VENUES = [
+  "Churches",
+  "Conferences",
+  "Universities",
+  "Schools",
+  "Women's Events",
+  "Youth Programmes",
+  "Organisations",
+];
+
+export const SOCIAL_LINKS = {
+  instagram: "https://instagram.com/lifeandrelationshipmatters",
+  facebook: "https://facebook.com/lifeandrelationshipmatters",
+  youtube: "https://youtube.com/@lifeandrelationshipmatters",
+  tiktok: "https://tiktok.com/@lifeandrelationshipmatters",
+};

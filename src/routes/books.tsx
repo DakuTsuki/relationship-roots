@@ -48,12 +48,12 @@ function Books() {
     <SiteLayout>
       <section className="bg-cream py-20 md:py-24">
         <div className="container-prose text-center">
-          <div className="eyebrow">Books &amp; Shop</div>
+          <div className="eyebrow">The Relationship Roadmap™</div>
           <h1 className="mx-auto mt-3 max-w-3xl font-serif text-4xl leading-tight text-foreground md:text-5xl">
-            Wisdom, in your hands.
+            One Roadmap. Six Books. A Lifetime of Wiser Decisions.
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            Every book maps to a stage of The Relationship Roadmap™. Read them in order, or start where you are.
+            You're not buying six books, you're beginning one transformational journey. Each book is a stage of The Relationship Roadmap™, from preparing yourself for love to building a marriage that lasts.
           </p>
         </div>
       </section>
