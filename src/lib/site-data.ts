@@ -179,6 +179,10 @@ export const SPEAKING_VENUES = [
   "Organisations",
 ];
 
+export const COLLECTION_URL = "https://selar.com/m/praiseiworima";
+
+export const CONTACT_EMAIL = "Praise@lifeandrelationshipmatters.com";
+
 export const SOCIAL_LINKS = {
   instagram: "https://instagram.com/lifeandrelationshipmatters",
   facebook: "https://facebook.com/lifeandrelationshipmatters",
