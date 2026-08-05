@@ -11,6 +11,7 @@ import {
   WHY_US,
   SPEAKING_TOPICS,
   SPEAKING_VENUES,
+  COLLECTION_URL,
 } from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
@@ -383,6 +384,63 @@ function Home() {
                 Listen to the Podcast
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Personal note from Praise */}
+      <section className="bg-cream py-20">
+        <div className="container-prose">
+          <div className="mx-auto max-w-3xl rounded-[2rem] border border-border bg-background p-10 shadow-soft md:p-14">
+            <p className="font-serif text-2xl italic leading-snug text-primary md:text-3xl">
+              One wise decision today can transform your relationships tomorrow.
+            </p>
+            <p className="mt-6 text-muted-foreground">
+              Hello, I'm Praise Iworima, founder of Life &amp; Relationship Matters.
+            </p>
+            <p className="mt-4 text-muted-foreground">
+              I believe healthier relationships are built through wisdom, understanding,
+              and intentional choices. That is why I created The Relationship Roadmap™
+              Collection, a practical collection of eBooks to help you:
+            </p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+              {[
+                { icon: "❤️", text: "Make wiser relationship choices" },
+                { icon: "💍", text: "Prepare for a stronger marriage" },
+                { icon: "💬", text: "Improve communication and connection" },
+                { icon: "💔", text: "Heal from heartbreak and move forward" },
+              ].map((i) => (
+                <li key={i.text} className="flex items-start gap-3 text-sm text-foreground/80">
+                  <span aria-hidden="true">{i.icon}</span>
+                  {i.text}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 text-muted-foreground">
+              Whether you are single, dating, engaged, married, or rebuilding after a
+              difficult season, there is a resource designed for your journey.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href={COLLECTION_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:opacity-90"
+              >
+                Explore The Relationship Roadmap™ Collection
+                <ArrowRight className="h-4 w-4" />
+              </a>
+              <Link
+                to="/books"
+                className="rounded-full border border-primary/30 px-6 py-3 text-sm font-medium text-primary hover:bg-accent"
+              >
+                See The Six Stages
+              </Link>
+            </div>
+            <p className="mt-8 border-t border-border pt-6 font-serif text-lg italic text-foreground/80">
+              Because better relationships don't happen by chance; they are built
+              intentionally.
+            </p>
           </div>
         </div>
       </section>
