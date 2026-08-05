@@ -11,6 +11,7 @@ import {
   WHY_US,
   SPEAKING_TOPICS,
   SPEAKING_VENUES,
+  COLLECTION_URL,
 } from "../lib/site-data";
 
 export const Route = createFileRoute("/")({
