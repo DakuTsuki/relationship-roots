@@ -1,6 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
+import { CONTACT_EMAIL } from "../lib/site-data";
+
+function sendViaEmail(e: React.FormEvent<HTMLFormElement>, subjectPrefix: string) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const data = new FormData(form);
+  const entries = Array.from(data.entries()).filter(([, v]) => String(v).trim() !== "");
+  const subjectField = String(data.get("subject") ?? "").trim();
+  const subject = subjectField ? `${subjectPrefix}: ${subjectField}` : subjectPrefix;
+  const body = entries.map(([k, v]) => `${k}: ${v}`).join("\n");
+  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
