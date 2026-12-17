@@ -126,7 +126,7 @@ export const SERVICES = [
   {
     icon: "🎓",
     title: "Life & Relationship Matters Academy",
-    desc: "A future home for structured learning, courses, and transformational relationship education.",
+    desc: "A growing learning home for practical relationship teaching, self-guided resources, and transformational education.",
   },
 ];
 

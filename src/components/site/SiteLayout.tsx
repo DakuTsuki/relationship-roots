@@ -16,6 +16,7 @@ const navLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
+  { to: "/academy", label: "Academy" },
   { to: "/roadmap", label: "Roadmap" },
   { to: "/books", label: "Books" },
   { to: "/blog", label: "Blog" },
@@ -121,12 +122,14 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               <li><Link to="/" className="hover:text-gold">Home</Link></li>
               <li><Link to="/about" className="hover:text-gold">About</Link></li>
               <li><Link to="/services" className="hover:text-gold">Services</Link></li>
+              <li><Link to="/academy" className="hover:text-gold">Academy</Link></li>
               <li><Link to="/roadmap" className="hover:text-gold">The Roadmap™</Link></li>
             </ul>
           </div>
           <div>
             <div className="text-sm font-semibold uppercase tracking-widest text-gold">Connect</div>
             <ul className="mt-4 space-y-2 text-sm text-primary-foreground/80">
+              <li><Link to="/academy" className="hover:text-gold">Life &amp; Relationship Matters Academy</Link></li>
               <li><Link to="/books" className="hover:text-gold">Books &amp; Shop</Link></li>
               <li><Link to="/blog" className="hover:text-gold">Blog &amp; Podcast</Link></li>
               <li><Link to="/resources" className="hover:text-gold">Free Resources</Link></li>
