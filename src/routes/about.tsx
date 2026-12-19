@@ -54,8 +54,8 @@ function About() {
                 <p>
                   As former host of "Praiselife Line," Praise has guided thousands of
                   listeners through honest, practical conversations most of us were never
-                  taught, and is currently developing the Life &amp; Relationship Matters
-                  Academy, a home for structured, transformational learning.
+                  taught, and she is currently developing LAREM Academy, a home for
+                  structured, transformational learning.
                 </p>
               </div>
               <Link

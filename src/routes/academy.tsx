@@ -9,17 +9,18 @@ import {
   Video,
 } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
+import academyLogo from "../assets/larem-academy-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
     meta: [
-      { title: "The Academy | Life & Relationship Matters" },
+      { title: "LAREM Academy | Life & Relationship Matters" },
       {
         name: "description",
         content:
           "Explore practical relationship learning from Life & Relationship Matters, with a clear starting point in The Relationship Roadmap™.",
       },
-      { property: "og:title", content: "The Academy | Life & Relationship Matters" },
+      { property: "og:title", content: "LAREM Academy | Life & Relationship Matters" },
       {
         property: "og:description",
         content:
@@ -92,7 +93,7 @@ function Academy() {
       <section className="relative overflow-hidden bg-cream py-20 md:py-28">
         <div className="container-prose grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
           <div>
-            <div className="eyebrow">Life &amp; Relationship Matters Academy</div>
+            <div className="eyebrow">LAREM Academy · Life &amp; Relationship Matters</div>
             <h1 className="mt-4 max-w-3xl font-serif text-4xl leading-[1.08] text-foreground sm:text-5xl lg:text-6xl">
               Learn the wisdom to build relationships that last.
             </h1>
@@ -101,6 +102,14 @@ function Academy() {
               Find guidance for your season, learn at your own pace, and take one wise
               step at a time.
             </p>
+            <img
+              src={academyLogo.url}
+              alt="LAREM Academy, Life & Relationship Matters, Cohort One"
+              width={1192}
+              height={1280}
+              fetchPriority="high"
+              className="mt-7 aspect-[1192/1280] w-full max-w-[190px] rounded-2xl border border-border object-contain shadow-soft"
+            />
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 to="/roadmap"

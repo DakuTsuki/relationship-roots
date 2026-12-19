@@ -125,7 +125,7 @@ export const SERVICES = [
   },
   {
     icon: "🎓",
-    title: "Life & Relationship Matters Academy",
+    title: "LAREM Academy",
     desc: "A growing learning home for practical relationship teaching, self-guided resources, and transformational education.",
   },
 ];

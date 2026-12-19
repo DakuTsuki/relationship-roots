@@ -129,7 +129,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           <div>
             <div className="text-sm font-semibold uppercase tracking-widest text-gold">Connect</div>
             <ul className="mt-4 space-y-2 text-sm text-primary-foreground/80">
-              <li><Link to="/academy" className="hover:text-gold">Life &amp; Relationship Matters Academy</Link></li>
+              <li><Link to="/academy" className="hover:text-gold">LAREM Academy</Link></li>
               <li><Link to="/books" className="hover:text-gold">Books &amp; Shop</Link></li>
               <li><Link to="/blog" className="hover:text-gold">Blog &amp; Podcast</Link></li>
               <li><Link to="/resources" className="hover:text-gold">Free Resources</Link></li>

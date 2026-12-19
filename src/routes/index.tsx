@@ -362,7 +362,7 @@ function Home() {
             <div className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-primary/10 blur-2xl" />
             <img
               src={leadCoachImg}
-              alt="Praise Iworima, Lead Coach at Life & Relationship Matters Academy"
+              alt="Praise Iworima, Lead Coach at LAREM Academy"
               loading="lazy"
               className="w-full rounded-3xl object-cover shadow-elegant"
             />
@@ -373,7 +373,7 @@ function Home() {
               New writing and conversations, every week.
             </h2>
             <p className="mt-4 text-muted-foreground">
-              From the studio of the Life &amp; Relationship Matters Academy, honest teaching
+              From the studio of LAREM Academy, honest teaching
               and coaching to help you build love that truly lasts.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
