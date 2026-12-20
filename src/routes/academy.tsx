@@ -9,7 +9,7 @@ import {
   Video,
 } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
-import academyLogo from "../assets/larem-academy-logo.jpg.asset.json";
+import academyLogo from "../assets/larem-academy-logo-v2.png.asset.json";
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
