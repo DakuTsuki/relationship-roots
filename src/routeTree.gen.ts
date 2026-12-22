@@ -15,6 +15,7 @@ import { Route as AcademyRouteImport } from './routes/academy'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as BooksRouteImport } from './routes/books'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FreeGuidesRouteImport } from './routes/free-guides'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as RoadmapRouteImport } from './routes/roadmap'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -50,6 +51,11 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FreeGuidesRoute = FreeGuidesRouteImport.update({
+  id: '/free-guides',
+  path: '/free-guides',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesRoute = ResourcesRouteImport.update({
   id: '/resources',
   path: '/resources',
@@ -78,6 +84,7 @@ export interface FileRoutesByFullPath {
   '/blog': typeof BlogRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/free-guides': typeof FreeGuidesRoute
   '/resources': typeof ResourcesRoute
   '/roadmap': typeof RoadmapRoute
   '/services': typeof ServicesRoute
@@ -90,6 +97,7 @@ export interface FileRoutesByTo {
   '/blog': typeof BlogRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/free-guides': typeof FreeGuidesRoute
   '/resources': typeof ResourcesRoute
   '/roadmap': typeof RoadmapRoute
   '/services': typeof ServicesRoute
@@ -103,6 +111,7 @@ export interface FileRoutesById {
   '/blog': typeof BlogRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/free-guides': typeof FreeGuidesRoute
   '/resources': typeof ResourcesRoute
   '/roadmap': typeof RoadmapRoute
   '/services': typeof ServicesRoute
@@ -117,6 +126,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/books'
     | '/contact'
+    | '/free-guides'
     | '/resources'
     | '/roadmap'
     | '/services'
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/books'
     | '/contact'
+    | '/free-guides'
     | '/resources'
     | '/roadmap'
     | '/services'
@@ -141,6 +152,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/books'
     | '/contact'
+    | '/free-guides'
     | '/resources'
     | '/roadmap'
     | '/services'
@@ -154,6 +166,7 @@ export interface RootRouteChildren {
   BlogRoute: typeof BlogRoute
   BooksRoute: typeof BooksRoute
   ContactRoute: typeof ContactRoute
+  FreeGuidesRoute: typeof FreeGuidesRoute
   ResourcesRoute: typeof ResourcesRoute
   RoadmapRoute: typeof RoadmapRoute
   ServicesRoute: typeof ServicesRoute
@@ -204,6 +217,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/free-guides': {
+      id: '/free-guides'
+      path: '/free-guides'
+      fullPath: '/free-guides'
+      preLoaderRoute: typeof FreeGuidesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources': {
       id: '/resources'
       path: '/resources'
@@ -242,6 +262,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogRoute: BlogRoute,
   BooksRoute: BooksRoute,
   ContactRoute: ContactRoute,
+  FreeGuidesRoute: FreeGuidesRoute,
   ResourcesRoute: ResourcesRoute,
   RoadmapRoute: RoadmapRoute,
   ServicesRoute: ServicesRoute,
