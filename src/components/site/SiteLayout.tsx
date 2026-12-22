@@ -22,6 +22,7 @@ const navLinks = [
   { to: "/blog", label: "Blog" },
   { to: "/resources", label: "Free Resources" },
   { to: "/contact", label: "Contact" },
+  { to: "/free-guides", label: "Free Guides" },
 ] as const;
 
 export function SiteLayout({ children }: { children: ReactNode }) {
