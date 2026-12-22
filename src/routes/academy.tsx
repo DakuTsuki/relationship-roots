@@ -102,7 +102,7 @@ function Academy() {
               step at a time.
             </p>
             <img
-              src="public/Images/larem-academy-logo.png"
+              src="/images/larem-academy-logo.png"
               alt="LAREM Academy, Life & Relationship Matters, Cohort One"
               width={1192}
               height={1280}
