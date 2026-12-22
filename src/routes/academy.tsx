@@ -9,7 +9,6 @@ import {
   Video,
 } from "lucide-react";
 import { SiteLayout } from "../components/site/SiteLayout";
-import academyLogo from "../assets/larem-academy-logo-v2.png.asset.json";
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
@@ -103,7 +102,7 @@ function Academy() {
               step at a time.
             </p>
             <img
-              src={academyLogo.url}
+              src="/images/larem-academy-logo.png"
               alt="LAREM Academy, Life & Relationship Matters, Cohort One"
               width={1192}
               height={1280}
