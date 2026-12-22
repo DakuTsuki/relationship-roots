@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { Menu, X, Mail, Instagram, Facebook, Youtube } from "lucide-react";
-import logo from "@/assets/larem-academy-logo-v2.png.asset.json";
+import logo from "@/assets/logo.png";
 import { SOCIAL_LINKS } from "@/lib/site-data";
 
 function TikTokIcon({ className }: { className?: string }) {
@@ -32,8 +32,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         <div className="container-prose flex h-16 items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2 min-w-0" onClick={() => setOpen(false)}>
             <img
-              src={logo.url}
-              alt="LAREM Academy logo"
+              src={logo}
+              alt="Life & Relationship Matters logo"
               width={36}
               height={36}
               className="h-10 w-10 shrink-0 object-contain"
